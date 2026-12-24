@@ -731,8 +731,12 @@ through [.releasetools.yaml](./.releasetools.yaml). Release notes use the
 from the `release-tools` marketplace. `/release:write` declares each change's
 note or `NONE`; `/release:prepare <version>` collates a release.
 
-Claude's project settings declare `release`. Codex's project settings enable
-it, with installation in its user cache:
+Install it at user level, in Claude Code or in Codex:
+
+```shell
+claude plugin marketplace add releasetools/agent-plugins
+claude plugin install release@release-tools
+```
 
 ```shell
 codex plugin marketplace add releasetools/agent-plugins
