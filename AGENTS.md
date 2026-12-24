@@ -30,10 +30,9 @@ The changelog guard requires a section for the committed version.
 The release workflow verifies that the requested version matches
 `package.json` and both version fields in `package-lock.json`.
 
-The project declares `release@release-tools` in `.claude/settings.json` and
-`.codex/config.toml`. Claude installs it with project scope. Codex reads the
-project's enablement settings and keeps the plugin cache in the user's Codex
-directory.
+Install `release@release-tools` at user level, in Claude Code and in Codex.
+This repository declares no plugin of its own: a project install keeps its own
+version and conflicts with the user's.
 
 `.releasetools.yaml` declares `trigger: dispatch`, so the `release` plugin runs
 `release.yaml` with the bare version and the release commit, and the workflow
