@@ -147,7 +147,7 @@ jobs:
       # as immutable-tag asks.
       - name: 🔏 Publish the tree, signed
         id: publish
-        uses: releasetools/actions/signed-push@79341b307186c331cd452d380358be4cdcf8756e # v0.14.0
+        uses: releasetools/actions/signed-push@2e1889110a8042dfb63e282ea51f371f5f5fffe1 # v0.16.1
         with:
           source-dir: publish
           target-repo: ${{ github.repository }}
