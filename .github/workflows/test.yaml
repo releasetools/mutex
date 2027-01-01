@@ -35,10 +35,10 @@ jobs:
         run: git fetch --no-tags --unshallow origin "$BASE_SHA" "$HEAD_SHA"
 
       - name: Check version increments
-        uses: releasetools/actions/versions-guard@67debbf80f8eed510d854743805e252a910e42df # v0.17.0
+        uses: releasetools/actions/versions-guard@e0e74e36509b78dc8ea947f92666e032ae295fed # v0.18.0
 
       - name: Check changelog entries
-        uses: releasetools/actions/changelog-guard@67debbf80f8eed510d854743805e252a910e42df # v0.17.0
+        uses: releasetools/actions/changelog-guard@e0e74e36509b78dc8ea947f92666e032ae295fed # v0.18.0
 
   build-and-test:
     name: build-and-test (${{ matrix.os }})
